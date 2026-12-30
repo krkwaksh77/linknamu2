@@ -24,7 +24,7 @@ export default function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      className="grid h-11 w-11 place-items-center rounded-full transition-colors hover:bg-leaf-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-leaf-600 dark:hover:bg-night-700 dark:focus-visible:outline-leaf-300"
+      className="grid h-11 w-11 place-items-center rounded-full transition-colors hover:bg-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-kingfisher-600 dark:hover:bg-night-700 dark:focus-visible:outline-kingfisher-300"
     >
       {/* 현재 테마는 CSS로 구분해 서버/클라이언트 렌더링 불일치를 피합니다. */}
       <span className="dark:hidden">

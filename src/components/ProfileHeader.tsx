@@ -12,10 +12,10 @@ export default function ProfileHeader({ name, bio, image }: Props) {
         width={176}
         height={176}
         priority
-        className="h-44 w-44 rounded-full object-cover ring-4 ring-white dark:ring-night-700"
+        className="h-44 w-44 rounded-full object-cover ring-4 ring-cream dark:ring-night-700"
       />
       <h1 className="mt-6 text-2xl font-bold tracking-tight">{name}</h1>
-      <p className="mt-2 text-balance text-base text-leaf-900/75 dark:text-leaf-100/80">{bio}</p>
+      <p className="mt-2 text-balance text-base text-ink/75 dark:text-cream/80">{bio}</p>
     </header>
   );
 }

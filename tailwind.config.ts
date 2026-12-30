@@ -6,9 +6,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // 라이트: 잎 / 다크: 밤의 숲
-        leaf: { 50: "#eef4ea", 100: "#dce8d5", 300: "#a3c195", 600: "#3f7040", 900: "#1c3322" },
-        night: { 950: "#0f1a14", 900: "#18271e", 700: "#2f4637" },
+        // 흰 화면 + 크림색 카드, 주요 버튼에만 청록색을 씁니다.
+        ink: "#17181a",
+        cream: "#f6f1eb",
+        mist: "#e7e8e3",
+        kingfisher: { 300: "#6cc5cd", 600: "#0a7a84", 700: "#075f67" },
+        night: { 950: "#121315", 900: "#1d1f21", 700: "#303336" },
       },
       fontFamily: {
         sans: ["Pretendard Variable", "Pretendard", "system-ui", "sans-serif"],
