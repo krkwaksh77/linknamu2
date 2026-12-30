@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  .dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-leaf-50 text-leaf-900 antialiased dark:bg-night-950 dark:text-leaf-50;
+    word-break: keep-all;
+  }
+}
