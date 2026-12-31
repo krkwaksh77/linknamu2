@@ -19,5 +19,5 @@ export async function getDb() {
       });
   }
   const client = await globalForMongo.mongoClient;
-  return client.db(process.env.MONGODB_DB || "linknamu");
+  return client.db(process.env.MONGODB_DB || "linknamu2");
 }

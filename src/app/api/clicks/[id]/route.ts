@@ -11,8 +11,8 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
   }
 
   try {
-    await recordClick(id);
-    return new NextResponse(null, { status: 204 });
+    const count = await recordClick(id);
+    return NextResponse.json({ count });
   } catch (error) {
     console.error("클릭 수 저장 실패:", error);
     return NextResponse.json({ error: "클릭 수를 저장하지 못했습니다." }, { status: 503 });
